@@ -23,7 +23,7 @@ def style_background_dashboard():
         """
         <style>
             .stApp {
-                background: #e03fff !important;
+                background: #e0e3ff !important;
             }
         </style>
         """,
@@ -53,7 +53,7 @@ def style_base_layout():
             }
             button {
                 border-radius: 1.5rem !important;
-                background: #5865F2 !important;
+                background-color: #5865F2 !important;
                 color: white !important;
                 padding: 10px 20px !important;
                 border: none !important;
@@ -61,7 +61,7 @@ def style_base_layout():
             }
             button[kind="secondary"] {
                 border-radius: 1.5rem !important;
-                background: #EB459E !important;
+                background-color: #EB459E !important;
                 color: white !important;
                 padding: 10px 20px !important;
                 border: none !important;
